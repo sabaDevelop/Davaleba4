@@ -4,7 +4,7 @@
     {
         static void Main(string[] args)
         {
-            
+            /*
             //#1
             Console.Write("sheiyvane radiusi: ");
             int r = int.Parse(Console.ReadLine());
@@ -12,6 +12,28 @@
             int sxvaoba = 2 * r * r;
 
             Console.WriteLine($"pasuxi {sxvaoba}");
+            */
+
+            /*
+            //#2
+            string[] symbols = { "@", "a", "@", "@", "@", "@" };
+
+            bool mogeba = true;
+
+            for (int i = 1; i < symbols.Length; i++)
+            {
+                if (symbols[i] != symbols[0])
+                {
+                    mogeba = false;
+                    break;
+                }
+            }
+
+            if (mogeba)
+                Console.WriteLine("Yes");
+            else
+                Console.WriteLine("No");
+            */
 
             /*
             //#3
